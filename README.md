@@ -12,18 +12,9 @@ YouTube stays unlocked until the next LeetCode day starts at 00:00 UTC (4 PM Pac
 
 ## Install / update (Chrome or Edge)
 
-1. Go to `chrome://extensions` (or `edge://extensions`).
-2. Turn on **Developer mode** (top right).
-3. First time: click **Load unpacked** and pick this folder.
-   Updating: click the circular **reload** arrow on the LeetYT card, then refresh any open leetcode.com tabs.
-4. In Settings, enter your LeetCode username (only needed for the "Already solved? Check now" button).
-
-## Settings
-
-- **Problem:** LeetCode's daily, or a random free problem at Easy / Medium / Hard. Random mode picks one problem per day, and it has to be solved after it was picked.
-- **Give-up video:** turn the 30-minute video on or off, or paste a different YouTube link.
-- **Sound:** built-in fanfare, your own audio file (up to 5 MB), or off. Use **Preview** to hear it.
-- **Cat:** turn the popup on or off.
+1. Go to chrome extensions and download leetYT
+2. In Settings, enter your LeetCode username (only needed for the "Already solved? Check now" button).
+3. You can't use youtube until you solve a leetcode daily or random problem
 
 ## Notes
 
@@ -31,7 +22,3 @@ YouTube stays unlocked until the next LeetCode day starts at 00:00 UTC (4 PM Pac
   **Already solved? Check now** on the lock page. That checks your public recent submissions instead.
 - This uses LeetCode's unofficial endpoints (the same ones leetcode.com uses), so a LeetCode update could break it.
 - To use it in Incognito, turn on "Allow in Incognito" in the extension's details.
-
-## Credits
-
-- Cat images: the two pictures you supplied, with backgrounds removed (`img/cat-up.png`, `img/cat-down.png`).
