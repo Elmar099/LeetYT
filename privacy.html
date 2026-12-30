@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LeetYT Privacy Policy</title>
+  <style>
+    body { max-width: 720px; margin: 48px auto; padding: 0 20px; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1a1a1a; }
+    h1 { font-size: 28px; margin-bottom: 4px; }
+    h2 { font-size: 19px; margin-top: 32px; }
+    .muted { color: #666; }
+    code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; }
+    li { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <h1>LeetYT Privacy Policy</h1>
+  <p class="muted">Effective December 30, 2026</p>
+
+  <p>LeetYT is a browser extension that blocks YouTube until you solve a LeetCode problem. This page explains what data the extension uses and where it goes. In short: <strong>the developer does not collect any of your data.</strong> There is no LeetYT server, account, analytics or advertising.</p>
+
+  <h2>Data stored on your computer</h2>
+  <p>LeetYT keeps the following in your browser's local extension storage. It never leaves your computer except as described in the next section:</p>
+  <ul>
+    <li>Your LeetCode username, if you enter one.</li>
+    <li>Your settings: daily or random problem, difficulty, sound, cat popup, and the 30-minute video link.</li>
+    <li>Today's problem, the date you last solved it, your streak, and when you first opened today's problem (for the 30-minute timer).</li>
+    <li>A sound file, only if you choose your own success sound.</li>
+  </ul>
+
+  <h2>Data sent to LeetCode</h2>
+  <p>LeetYT sends requests over HTTPS to LeetCode's public API at <code>leetcode.com</code> to:</p>
+  <ul>
+    <li>get today's daily problem, or a random problem at your chosen difficulty;</li>
+    <li>look up your public LeetCode profile and your recent accepted submissions, using the username you entered. This only happens when you test your username or press "Already solved? Check now".</li>
+  </ul>
+  <p>These requests go only to LeetCode. They are not sent to the developer or anyone else. LeetCode's handling of them is covered by LeetCode's own privacy policy.</p>
+
+  <h2>What LeetYT reads in your browser</h2>
+  <ul>
+    <li><strong>On leetcode.com:</strong> the address of the problem you have open (to start the 30-minute timer), and the result LeetCode returns when you press Submit: the problem and whether it was accepted. LeetYT uses this only to show the cat popup and unlock YouTube. It does not read your code or anything else on the page.</li>
+    <li><strong>On YouTube:</strong> the address of YouTube tabs, so it can redirect them to the lock page while YouTube is locked. These addresses are not stored or sent anywhere.</li>
+  </ul>
+
+  <h2>What LeetYT does not do</h2>
+  <ul>
+    <li>It does not collect, sell or share your data.</li>
+    <li>It does not track your browsing on any other website.</li>
+    <li>It does not use your data for advertising, credit or any purpose other than the features above.</li>
+  </ul>
+
+  <h2>Deleting your data</h2>
+  <p>Removing the extension deletes everything it stored. You can also clear your username in LeetYT's settings at any time.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date. Questions or concerns: open an issue at <a href="https://github.com/Elmar099/LeetYT/issues">github.com/Elmar099/LeetYT/issues</a>.</p>
+</body>
+</html>
