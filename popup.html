@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { width: 260px; padding: 16px; }
+    .state { font-size: 18px; font-weight: 700; }
+    .state.locked { color: var(--accent); }
+    .state.open { color: var(--ok); }
+    .row { display: flex; gap: 8px; margin-top: 14px; }
+    .row .btn { flex: 1; text-align: center; padding: 8px 10px; font-size: 13px; }
+    p { margin: 4px 0 0; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="state" id="state">…</div>
+  <p class="muted" id="detail"></p>
+  <p class="muted" id="streak"></p>
+  <div class="row">
+    <button class="btn" id="settings">Settings</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

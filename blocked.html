@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>YouTube is locked · LeetYT</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+    main { width: 100%; max-width: 560px; }
+    h1 { font-size: 28px; margin: 0 0 4px; }
+    .sub { margin: 0 0 22px; }
+    .label { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+    .title { font-size: 22px; font-weight: 700; margin: 6px 0 4px; }
+    .meta { display: flex; gap: 10px; align-items: center; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+    .foot { display: flex; justify-content: space-between; margin-top: 16px; font-size: 13px; }
+    #setup { margin-top: 18px; display: none; }
+    #setup .row { display: flex; gap: 8px; }
+    #setup input { flex: 1; }
+    .hidden { display: none !important; }
+
+    /* Success overlay */
+    #win {
+      position: fixed; inset: 0; display: grid; place-items: center;
+      background: radial-gradient(ellipse at center, rgba(0,0,0,.55), rgba(0,0,0,.92));
+      opacity: 0; pointer-events: none; transition: opacity .25s ease;
+    }
+    #win.show { opacity: 1; pointer-events: auto; }
+    #win .inner { text-align: center; transform: scale(.85); transition: transform .45s cubic-bezier(.2,1.6,.4,1); }
+    #win.show .inner { transform: scale(1); }
+    #win .big {
+      font-size: clamp(44px, 8vw, 92px); font-weight: 900; letter-spacing: .02em; line-height: 1;
+      color: var(--accent); text-transform: uppercase;
+      text-shadow: 0 4px 0 #000, 0 0 40px rgba(255,161,22,.35);
+    }
+    #win .small { margin-top: 18px; font-size: 18px; color: #fff; text-shadow: 0 2px 0 #000; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>YouTube is locked</h1>
+    <p class="sub muted">Solve today's LeetCode problem to unlock it for the rest of the day. Once you submit an accepted solution, this page unlocks by itself.</p>
+
+    <div class="card">
+      <div id="loading" class="muted">Loading today's problem…</div>
+
+      <div id="loadError" class="hidden">
+        <div class="msg err" id="loadErrorText"></div>
+        <div class="actions"><button class="btn" id="retry">Try again</button></div>
+      </div>
+
+      <div id="challenge" class="hidden">
+        <div class="label" id="label">Today's problem</div>
+        <div class="title" id="title"></div>
+        <div class="meta">
+          <span class="badge" id="difficulty"></span>
+          <span class="muted" id="reward"></span>
+        </div>
+
+        <div class="actions">
+          <a class="btn primary" id="open" target="_blank" rel="noopener">Open on LeetCode ↗</a>
+          <button class="btn" id="verify">Already solved? Check now</button>
+        </div>
+
+        <div id="setup">
+          <label for="username">Your LeetCode username</label>
+          <div class="row">
+            <input type="text" id="username" placeholder="your-username" autocomplete="off">
+            <button class="btn" id="saveUser">Save</button>
+          </div>
+        </div>
+
+        <div class="muted" id="timer" style="margin-top:14px;font-size:13px"></div>
+        <div class="msg" id="msg"></div>
+      </div>
+    </div>
+
+    <div class="foot muted">
+      <span id="streak"></span>
+      <a href="options.html" target="_blank">Settings</a>
+    </div>
+  </main>
+
+  <div id="win" aria-live="polite">
+    <div class="inner">
+      <div class="big">Problem solved</div>
+      <div class="small" id="winSmall"></div>
+    </div>
+  </div>
+
+  <script src="sound.js"></script>
+  <script src="blocked.js"></script>
+</body>
+</html>
